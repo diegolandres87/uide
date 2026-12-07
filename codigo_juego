@@ -1,0 +1,54 @@
+#PRIMERA VERSION DEL JUEGO PIEDRA PAPEL TIJERA
+
+import random
+
+# OPCIONES DISPONIBLES DEL JUEGO:
+    
+opciones = {1: "piedra", 2: "papel", 3: "tijera"}
+
+# CICLO PRINCIPAL DEL PROGRAMA A DESARROLLAR
+while True:
+
+    print("\n+++++++ PIEDRA, PAPEL O TIJERA ++++++++")
+    print("1. PIEDRA")
+    print("2. PAPEL")
+    print("3. TIJERA")
+    print("4. SALIR")
+
+ # SOLICITAR LA OPCION DEL USUARIO
+    try:
+        usuario = int(input("\nSELECCIONA UNA OPCION: "))
+    except ValueError:
+        print("OPCION INVALIDA: DEBES INGRESAR UN NUMERO DEL 1 AL 4")
+        continue
+
+# COMPROBAR SI EL USUARIO DESEA SALIR
+    if usuario == 4:
+        print("\nGRACIAS POR JUGAR CONMIGO!")
+        break
+
+# VALIDAR LA OPCION INGRESADA
+    if usuario not in opciones:
+        print("OPCION INVALIDA / INTENTA NUEVAMENTE")
+        continue
+
+# GENERAR LA SELECCION ALEATORIA DE LA COMPUTADORA
+    computadora = random.randint(1, 3)
+
+    print("\nTU SELECCION:", opciones[usuario])
+    print("SELECCION DE LA COMPUTADORA:", opciones[computadora])
+
+# DETERMINAR EL RESULTADO DE LA PARTIDA
+    if usuario == computadora:
+        print("\nRESULTADO: EMPATE")
+
+    elif (usuario == 1 and computadora == 3) or \
+         (usuario == 2 and computadora == 1) or \
+         (usuario == 3 and computadora == 2):
+
+        print("\nRESULTADO: ¡GANASTE!")
+
+    else:
+        print("\nRESULTADO: ¡PERDISTE!")
+
+  
