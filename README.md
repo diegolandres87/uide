@@ -6,7 +6,9 @@ PIEDRA-PAPEL-TIJERA/
 │
 ├── main.py
 ├── menus.py
-│
+├── enlace YouTube del video explicativo del trabajo autónomo 3.
+├── enlace YouTube del video de la demostración del código corriendo.
+|
 ├── diagramas/
 │   ├── diagrama_flujo_principal.png
 │   └── diagrama_logica_juego.png
