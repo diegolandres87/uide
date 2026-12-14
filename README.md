@@ -2,9 +2,10 @@
 LOGICA DE PROGAMACIÓN UIDE
 En este repositorio se va a subir toda la información relativa al juego PIEDRA, PAPEL o TIJERA.
 
-piedra-papel-tijera/
+PIEDRA-PAPEL-TIJERA/
 │
-├── README.md
+├── main.py
+├── menus.py
 │
 ├── diagramas/
 │   ├── diagrama_flujo_principal.png
